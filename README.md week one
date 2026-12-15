@@ -1,0 +1,22 @@
+# EcoTwin: Reinforcement Learning for Urban Carbon Dispersal
+
+Standard traffic light control tries to reduce waiting time only. It ignores the CO2 and smog that build up at busy intersections. EcoTwin is a digital twin of a city grid in the SUMO traffic simulator, where a Reinforcement Learning agent learns to control the traffic lights to reduce both waiting time and carbon emissions. A map dashboard shows the live traffic and the carbon concentration.
+
+Built as part of an internship project at Infotact Solutions.
+
+## Modules
+
+- SUMO for the city grid, traffic and CO2 emissions
+- Reinforcement Learning agent (PPO) for the traffic lights
+- FastAPI and WebSockets to stream the live simulation
+- React and Deck.gl for the map dashboard
+
+## Progress
+
+### Week 1
+
+In progress: SUMO city grid and traffic demand, fixed timer baseline, React and Deck.gl map scaffolding.
+
+## Author
+
+Muhammad Safwan Shereef

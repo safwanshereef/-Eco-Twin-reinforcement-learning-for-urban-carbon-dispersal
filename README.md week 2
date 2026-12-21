@@ -1,0 +1,44 @@
+EcoTwin – Week 2: RL Environment & Live Rendering
+
+Project Overview
+
+Week 2 focuses on integrating Reinforcement Learning into the EcoTwin project and connecting the backend simulation with the frontend dashboard for live visualization.
+
+Week 2 Objectives
+
+1. Backend – RL Environment
+
+- Wrap the SUMO simulation into a custom OpenAI Gym environment.
+- Define the complex reward function.
+- Penalize both wait times and localized CO2 buildup.
+- Prepare the environment for Reinforcement Learning agent training.
+
+2. Frontend – Live Rendering
+
+- Connect the frontend with the backend using WebSockets.
+- Receive live simulation states.
+- Display moving vehicle positions.
+- Update traffic conditions dynamically.
+- Render real-time simulation data on the dashboard.
+
+Technologies Used
+
+- Python
+- SUMO
+- OpenAI Gym
+- React
+- WebSockets
+- Deck.gl / Leaflet
+
+Expected Outcome
+
+By the end of Week 2:
+
+- The SUMO simulation is integrated with a custom RL environment.
+- A reward function is defined to balance traffic wait times and CO2 emissions.
+- WebSocket communication is established.
+- Live vehicle positions and simulation updates are displayed on the dashboard.
+
+Conclusion
+
+Week 2 establishes the connection between the Reinforcement Learning environment and the frontend dashboard, enabling real-time visualization of urban traffic simulation data.

@@ -1,0 +1,10 @@
+eclipse-sumo
+traci
+sumolib
+pandas
+matplotlib
+notebook
+numpy
+gymnasium
+fastapi
+uvicorn[standard]

@@ -8,3 +8,4 @@ numpy
 gymnasium
 fastapi
 uvicorn[standard]
+stable-baselines3
